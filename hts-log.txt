@@ -1,0 +1,43 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 26 Feb 2025 10:30:45 at https://annaianbalayaa.org/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://annaianbalayaa.org/ -O1 "C:\Users\Niranjan\OneDrive\Desktop\New folder (2)\Trust" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+10:32:27	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/index.html (from https://annaianbalayaa.org/)
+10:32:30	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/annai_anbalayaa@facebook (from https://annaianbalayaa.org/)
+10:32:30	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/abc@twiiter (from https://annaianbalayaa.org/)
+10:32:30	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/annai_anbalayaa (from https://annaianbalayaa.org/)
+10:32:30	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/public/uploads/logo/1722423024.png (from https://annaianbalayaa.org/)
+10:32:30	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/i1pjgizg9adehuqzbpc3f1zvuzbsyzbd.js (from https://annaianbalayaa.org/)
+10:32:30	Warning: 	Retry after error -4 (No data (connection closed)) at link https://annaianbalayaa.org/websiteassets/vendors/fontawesome/webfonts/fa-brands-400.eot (from https://annaianbalayaa.org/websiteassets/vendors/fontawesome/css/all.min.css)
+10:32:30	Warning: 	Retry after error -4 (No data (connection closed)) at link https://annaianbalayaa.org/websiteassets/vendors/fontawesome/webfonts/fa-brands-400d41d.eot? (from https://annaianbalayaa.org/websiteassets/vendors/fontawesome/css/all.min.css)
+10:32:30	Warning: 	Retry after error -4 (No data (connection closed)) at link https://annaianbalayaa.org/websiteassets/vendors/fontawesome/webfonts/fa-brands-400.woff2 (from https://annaianbalayaa.org/websiteassets/vendors/fontawesome/css/all.min.css)
+10:32:31	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/websiteassets/images/child3.pg (from https://annaianbalayaa.org/child_details)
+10:32:31	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/websiteassets/images/child7.pg (from https://annaianbalayaa.org/tution_details)
+10:32:31	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/donation-details.html (from https://annaianbalayaa.org/donate)
+10:32:32	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png (from https://annaianbalayaa.org/contact)
+10:32:32	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/gallery/websiteassets/images/shapes/cta-2-shape-1.png (from https://annaianbalayaa.org/gallery/25)
+10:32:32	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/gallery/websiteassets/images/shapes/arrow-1.png (from https://annaianbalayaa.org/gallery/25)
+10:32:32	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/gallery/websiteassets/images/backgrounds/footer-bg-1-1.jpg (from https://annaianbalayaa.org/gallery/25)
+10:32:32	Warning: 	Retry after error -4 (Incorrect length (1670906 Bytes, 4904564 expected)) at link https://annaianbalayaa.org/public/uploads/galley/172242267682.png (from https://annaianbalayaa.org/gallery/26)
+10:32:32	Warning: 	Retry after error -4 (Incorrect length (507642 Bytes, 5990256 expected)) at link https://annaianbalayaa.org/public/uploads/galley/172242267639.png (from https://annaianbalayaa.org/gallery/26)
+10:32:32	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/privacy (from https://annaianbalayaa.org/privacy-policy1)
+10:32:32	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/about (from https://annaianbalayaa.org/privacy-policy1)
+10:32:32	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/8jrkgztovafj75poeoy4qh7kthwrmpmp.js (from https://annaianbalayaa.org/privacy-policy1)
+10:32:32	Warning: 	Retry after error -4 (No data (connection closed)) at link https://annaianbalayaa.org/donate.php (from https://annaianbalayaa.org/terms)
+10:32:33	Warning: 	Retry after error -4 (No data (connection closed)) at link https://annaianbalayaa.org/privacyanbalayaa (from https://annaianbalayaa.org/terms)
+10:32:54	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/i1pjgizg9adehuqzbpc3f1zvuzbsyzbd.js (from https://annaianbalayaa.org/)
+10:32:54	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png (from https://annaianbalayaa.org/contact)
+10:32:54	Warning: 	Retry after error -4 (Incorrect length (3980752 Bytes, 5990256 expected)) at link https://annaianbalayaa.org/public/uploads/galley/172242267639.png (from https://annaianbalayaa.org/gallery/26)
+10:32:55	Warning: 	Retry after error -5 (error:00000001:lib(0):func(0):reason(1)) at link https://code.tidio.co:443/8jrkgztovafj75poeoy4qh7kthwrmpmp.js (from https://annaianbalayaa.org/privacy-policy1)
+10:32:55	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/donate.php (from https://annaianbalayaa.org/terms)
+10:32:55	Error: 	"Not Found" (404) at link https://annaianbalayaa.org/privacyanbalayaa (from https://annaianbalayaa.org/terms)
+10:32:55	Error: 	"error:00000001:lib(0):func(0):reason(1)" (-5) after 2 retries at link https://code.tidio.co:443/i1pjgizg9adehuqzbpc3f1zvuzbsyzbd.js (from https://annaianbalayaa.org/)
+10:32:55	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png (from https://annaianbalayaa.org/contact)
+10:32:55	Error: 	"error:00000001:lib(0):func(0):reason(1)" (-5) after 2 retries at link https://code.tidio.co:443/8jrkgztovafj75poeoy4qh7kthwrmpmp.js (from https://annaianbalayaa.org/privacy-policy1)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 10 seconds : 309 links scanned, 276 files written (143159152 bytes overall) [142796173 bytes received at 1098432 bytes/sec], 793998 bytes transferred using HTTP compression in 12 files, ratio 26%, 7.6 requests per connection
+(18 errors, 14 warnings, 0 messages)
